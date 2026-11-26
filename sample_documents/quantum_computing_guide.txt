@@ -1,0 +1,18 @@
+Quantum Computing Primer & Breakthroughs
+
+1. Fundamental Principles
+Quantum computers exploit the unique properties of quantum mechanics—namely superposition and entanglement—to perform calculations that are intractable for classical supercomputers.
+While a classical bit exists as either a 0 or a 1, a quantum bit (qubit) can exist in a linear superposition of both states simultaneously:
+|psi> = alpha |0> + beta |1>, where |alpha|^2 + |beta|^2 = 1.
+
+2. Quantum Supremacy & Advantage
+Quantum supremacy denotes the threshold where a quantum device solves a computational problem in reasonable time that would take thousands of years on classical supercomputers. Google demonstrated this in 2019 using the Sycamore 53-qubit processor. Today, systems with hundreds to thousands of superconducting and neutral-atom qubits are being tested for quantum advantage in chemistry, materials discovery, and financial risk modeling.
+
+3. Quantum Error Correction (QEC)
+The primary roadblock to commercial quantum scaling is decoherence—environmental noise destroying delicate quantum states.
+Surface codes and logical qubits combine multiple physical qubits with syndrome measurement cycles to detect and correct phase-flip and bit-flip errors without collapsing the underlying quantum information.
+
+4. Major Applications
+- Drug Discovery: Simulating molecular docking and protein folding at quantum molecular precision.
+- Optimization: Solving NP-hard combinatorial routing, supply-chain logistics, and energy grid allocation.
+- Cryptography: Post-Quantum Cryptography (PQC) standards (such as lattice-based Kyber and Dilithium) are replacing RSA/ECC to protect against Shor's algorithm.
